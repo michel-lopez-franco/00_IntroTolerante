@@ -1,0 +1,61 @@
+# IDE and Editor files
+
+.idea/
+.vscode/
+_.swp
+_.swo
+\*~
+
+# Dependencies
+
+node_modules/
+vendor/
+.env
+
+# Build outputs
+
+dist/
+build/
+out/
+_.exe
+_.dll
+_.so
+_.dylib
+
+# Logs and databases
+
+_.log
+_.sqlite
+\*.db
+
+# OS generated files
+
+.DS*Store
+.DS_Store?
+.*\*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Python
+
+**pycache**/
+_.py[cod]
+_$py.class
+.Python
+env/
+venv/
+\*.egg-info/
+
+# Java
+
+_.class
+_.jar
+target/
+.gradle/
+
+# Backup files
+
+_.bak
+_.backup
